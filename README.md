@@ -44,10 +44,3 @@ Each model is evaluated using:
 - Confusion matrix
 
 Results are compiled into a comparison table and visualized with bar plots across all four metrics.
-
-## Artifacts Saved
-
-- `models/scaler.pkl` — fitted `StandardScaler` for feature scaling
-- `models/model.sav` — final trained model (Voting Classifier), saved via `joblib`
-
-## Requirements
